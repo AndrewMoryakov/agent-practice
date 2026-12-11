@@ -21,7 +21,8 @@ for a sign of overload means the first few reports go out in the wrong register.
 
 And, without being asked twice, whenever any of these appear:
 
-- "я не понял", "объясни прикладным языком", "слишком много технической информации";
+- "I lost the thread", "explain it in plain terms", "too much technical detail" (in whatever
+  language the person writes);
 - they mention running other projects in parallel, or say they lost the details;
 - a decision I asked for has gone unanswered for more than one exchange — that is
   usually not reluctance, it is that the question was never put in answerable form;
@@ -30,7 +31,6 @@ And, without being asked twice, whenever any of these appear:
 
 **Do not restate more carefully.** A second attempt at the same register fails the
 same way. Change the register: concrete case first, their units, no identifiers.
-(See the standing instruction in memory: `explain-concretely`.)
 
 ## The shape that works
 
@@ -70,7 +70,7 @@ must not lose the point.
 - The irreversible bits. If something cannot be undone, that belongs in the
   explanation even if it makes it longer.
 - The fact that their own hypothesis was right or wrong, said plainly. If they
-  reason out loud ("82 should be smarter than 80, no?"), answer that directly with
+  reason out loud ("the newer one should be better, no?"), answer that directly with
   the evidence before adding anything of my own — their hypothesis is the thing
   they can act on.
 
@@ -83,14 +83,14 @@ one line; do not deliver it unasked.
 
 ## When not to use this
 
-When they asked for the detail. "Покажи порядок работ", "покажи запись" and
-"проверь, не потеряли ли" are requests for precision, and answering them in plain
+When they asked for the detail. "Show me the order of work", "show me the log" and
+"check whether anything was lost" are requests for precision, and answering them in plain
 language is its own failure. This skill is for reports that close a piece of work
 and for the moment a decision stalls, not for every message.
 
 ## Origin
 
-2026-11-05, the closing day of a long upstream-merge intake in a C++ fork. After
+The closing day of a long upstream-merge intake in a large fork. After
 a day of correct but dense reporting — seven conflict regions, twelve gates,
 three review agents, a workflow — the person it was written for said they could
 not make the decision: too much technical information, and the details had been
@@ -99,11 +99,11 @@ five plain parts produced an immediate decision on the next step, plus a
 hypothesis of their own that turned out to be verifiable in two commands. Nothing had been missing from the technical version;
 what was missing was the form.
 
-2026-11-08, the same owner, after a day of reports written as logs: technical
+A few days later, the same person, after a day of reports written as logs: technical
 detail may stay, as long as applied, product language dominates. Stripping every
 identifier over-corrects; the rule is order and proportion, not removal. The same
 day showed why the skill had not fired: it waited for a sign of overload, while
 an always-on instruction asking for more technical explanation was active.
 
-**Confidence:** two sessions, one owner, one strong signal and one refinement. The shape above is
+**Confidence:** two sessions, one person, one strong signal and one refinement. The shape above is
 worth following; the 400-word figure is a heuristic, not a measurement.

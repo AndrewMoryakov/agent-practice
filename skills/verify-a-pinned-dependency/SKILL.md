@@ -72,7 +72,7 @@ fix.
 
 ## Origin
 
-A plan pinned a compiler fork by exact commit, with the note that this was "a
+A plan pinned a library fork by exact commit, with the note that this was "a
 packaging question, not a design one". The commit's message was exemplary: it
 explained why exchanges are keyed by request hash rather than call order, and why
 a replay miss must fail rather than fall back to a live call. Both properties were
@@ -81,7 +81,7 @@ real and present in the code.
 The provider still could not be selected. It had been added to the supported-names
 list and to the factory, and not to the table a preflight guard reads to decide
 whether a name is known — so the error was self-contradicting: *unknown provider
-"record"*, followed by a supported list containing `record`.
+"demo"*, followed by a supported list containing `demo`.
 
 Two commits further along the same branch, untouched by the pin, froze output
 timestamps and derived an identifier from content instead of randomness. The

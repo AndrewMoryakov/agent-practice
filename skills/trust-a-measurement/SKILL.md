@@ -21,7 +21,7 @@ Repeating a too-short measurement does not make it reliable. If each repetition
 is shorter than the timescale of scheduler jitter, turbo transitions and
 background work, every repetition samples the same noise and the spread stays.
 
-Measured on 2026-09-10: comparing two builds with `-p 512 -r 3` gave
+In one comparison, two builds measured with a 512-token prompt phase and 3 repeats gave
 `285.00 ± 72.27` against `316.33 ± 81.54`. The spread was a quarter of the
 value and the comparison was worthless. The prompt phase lasted under two
 seconds. Lengthening the phase fourfold and raising repeats to ten gave
@@ -35,8 +35,8 @@ An instrumentation harness that reads a program's stdout has a contract no test
 covers. Compilers do not check it, unit tests do not exercise it, and the
 program's own internal validation passes while the harness reads the wrong line.
 
-Measured the same week: after an upstream merge, `llama-cli` gained its own
-timing summary line and stopped calling `llama_print_timings`. The harness regex
+Measured the same week: after an upstream merge, the command-line tool gained its own
+timing summary line and stopped calling its old timing-report function. The harness regex
 accepted both `runs` and `tokens`, so it began matching a line reporting
 generated tokens where it wanted decode calls — a permanent off-by-one. The
 sidecar's own footer was internally consistent and marked `complete: true`.
@@ -48,7 +48,7 @@ flag and therefore missed exactly this branch.
 
 ## 3. How much does the instrument perturb what it measures?
 
-Measure the perturbation instead of assuming it is small. The same MiniMax run
+Measure the perturbation instead of assuming it is small. The same decoding run
 gave 3.02 t/s and 164 MB per token unobserved, 2.56 t/s and 222 MB per token
 under an ETW capture, and 1.22 t/s with routing tracing enabled. Roughly a third
 and roughly a factor of two.
@@ -85,7 +85,7 @@ it to compare two runs over the same input throws away the thing that makes the
 comparison sharp: both sides saw the same items, so their per-item differences
 cancel the between-item spread.
 
-Measured on 2026-11-05: two builds of the same program, same model, same 29-chunk
+In another comparison, two builds of the same program, same model, same 29-chunk
 corpus slice, printed `10.7452 ± 0.36233` and `10.7082 ± 0.35996`. Read as
 intervals that is "overlapping, probably fine". Paired per chunk — reconstructing
 per-chunk nats from the running estimates — the difference was `+0.00345` with a
@@ -109,7 +109,7 @@ Before trusting a number from a new build of a measuring program, run it against
 an input where theory says it cannot differ from the old build, and check that it
 doesn't.
 
-On 2026-11-05 an upstream fix touched the AVX-512 path for a specific family of
+Once, an upstream fix touched a vectorised path for a specific family of
 quantization types. One of the two models under test contained none of those
 types, so a cross-read of both binaries on that model had to come out flat. It
 did (the paired numbers above), and only then was the second model — which does
@@ -121,5 +121,4 @@ evidence. It cost eleven minutes.
 
 If a measurement will not survive these five questions, say so and name which
 one it fails. A caveated number that is then quoted without its caveat does more
-damage than a missing number, because the caveat does not travel with it —
-see [[assumption-in-metafile-becomes-fact]].
+damage than a missing number, because the caveat does not travel with it.

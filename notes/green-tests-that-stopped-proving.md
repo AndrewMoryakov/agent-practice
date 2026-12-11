@@ -9,7 +9,7 @@ different causes and one detection habit.
 
 ## 1. The test pins a claim that became false
 
-A CLI printed `Initialized schema: v7` while the code's latest schema version was
+A CLI printed `schema version 7` while the code's latest schema version was
 8. An integration test asserted that exact string. So the suite was green, and
 what it was green about was a false statement to the user.
 
@@ -22,7 +22,7 @@ generated headers, API strings.
 
 ## 2. The test's subject moved out from under it
 
-`Materialization_rejects_a_same_length_corrupted_raw_blob` corrupted a raw blob
+`Import_rejects_a_same_length_corrupted_raw_blob` corrupted a raw blob
 and required the operation to refuse. Then the operation changed to read
 normalized documents from a different store. The raw blob it corrupts is no
 longer read by anything, so nothing is detected, and the test passes.
@@ -36,7 +36,7 @@ old artifact are suspects, not bystanders.**
 
 ## 3. The test's name claims more than its body
 
-`The_materialization_hash_distinguishes_different_normalized_documents` asserted
+`The_content_hash_distinguishes_different_documents` asserted
 that a column was populated. Nothing in it distinguished anything. The name was
 load-bearing: it is what a reader greps for when asking whether that property is
 covered.

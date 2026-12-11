@@ -77,11 +77,11 @@ scheme, not a refusal.
 
 A schema step added a per-member selector so a frozen snapshot would determine
 exactly which derived document a build reads. The pre-migration check validated
-that half and was silent about the other: the stored materialization manifest
+that half and was silent about the other: the stored manifest
 hash had been computed under an older domain string and was not recomputed,
 because it feeds the snapshot hash and therefore the snapshot's primary key.
 A snapshot with an unambiguous answer upgraded cleanly, looked healthy, and then
-failed materialization with "manifest no longer matches canonical identity".
+failed the next build with an identity-mismatch error.
 The repair was to refuse the upgrade while any snapshot existed at all.
 
 **Confidence:** one system, one migration pair; the mechanism is generic to

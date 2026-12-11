@@ -9,8 +9,8 @@ Use the narrow skills in this library as stages, not as competing workflows.
 
 ## Route
 
-1. Use `verify-runtime-claim` to identify the claim, observation method, artifact,
-   process, and configuration actually under test.
+1. Identify the claim, observation method, artifact, process, and configuration
+   actually under test.
 2. Use `reproduce-before-regression-test` when the failure is intermittent or
    has not been isolated outside its original caller.
 3. Use `environment-differential-diagnosis` only when equivalent artifacts behave
