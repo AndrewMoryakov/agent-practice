@@ -36,5 +36,4 @@ Bad: syntax parses, "all passed" prints, seven inspections never executed.
 
 From a health check that exited zero having skipped most of its own checks.
 
-**Confidence:** one episode; recorded in the index when the skill was written
-and moved here, where it loads with the procedure.
+**Confidence:** one episode, kept here where it loads with the procedure.

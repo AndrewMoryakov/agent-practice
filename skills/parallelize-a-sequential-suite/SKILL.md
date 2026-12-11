@@ -62,12 +62,12 @@ order and parallelize only inside each stage.
 
 ## Origin
 
-A game project's full check suite (walks of eleven series at three levels,
+A project's full check suite (scripted walks of many scenarios at three levels,
 online tests, screenshot comparisons) ran sequentially for about 40 minutes on a
-32-thread machine (2026-11-14). The same project had already met two of the
+many-core machine. The same project had already met two of the
 traps above while still sequential: random timeouts from a full shared
 temporary directory, and an account lockout caused by one logon event per
-browser launch (10 in 10 minutes). The speed-up itself has **not been measured
+browser launch (several in a few minutes). The speed-up itself has **not been measured
 yet**: this procedure is untested until a parallel run is compared with the
 sequential one as described in "Proving it".
 

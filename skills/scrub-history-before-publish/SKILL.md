@@ -39,5 +39,4 @@ one commit back in public history.
 
 From a full-history scan that caught an internal address in an example file one commit back, before a public push.
 
-**Confidence:** one episode; recorded in the index when the skill was written
-and moved here, where it loads with the procedure.
+**Confidence:** one episode, kept here where it loads with the procedure.

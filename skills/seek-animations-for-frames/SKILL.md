@@ -65,16 +65,16 @@ resting style is not its last keyframe. This is cheap enough to run for every ne
 
 ## Origin
 
-A 160-second cartoon of a children's game (2026-11-14). Frame sheets for review
+A 160-second animated intro for a game. Frame sheets for review
 were taken by waiting: about three minutes per sheet, and the same again after
 every fix. Seeking was then compared with waiting on the same page at 20, 34
 and 89.5 seconds: 0, 1 and 0 differing pixels out of 343,922; the three seeked
 frames took 0.5 s, the waited ones 89.5 s. The same project then used seeking
-in its test of the father's story lines, which change on the cartoon's
-timeline: every line was checked at the middle of its window without waiting
+in its test of the captions, which change on the animation's
+timeline: every caption was checked at the middle of its window without waiting
 160 seconds.
 
-The still-state comparison was added on 2026-11-15 for two later cartoons of the same game: four screens
+The still-state comparison was added later for two more animations of the same game: four screens
 differed by 1,727 to 6,218 pixels of 1,370,904, all of them in loops (sparkles, a blink, dust); nothing had moved.
 
 **Confidence:** high for CSS animations in Chromium (measured); not checked in
