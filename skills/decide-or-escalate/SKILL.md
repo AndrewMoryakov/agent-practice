@@ -65,8 +65,8 @@ exists — it is not about who is more competent.
 ## Origin
 
 Two design forks were escalated after the deciding criterion had already been
-derived and written into the working notes: the in-prose syntax for a citation a
-compiler writes, and whether to keep accepting a declaration form the producer is
+derived and written into the working notes: the syntax of a reference that a
+generator writes into its output, and whether to keep accepting a declaration form the producer is
 structurally unable to satisfy. The user asked why they had been sent up. Both
 were then settled from the existing criterion in a single step. Escalated in the
 same session and correctly: which host a month-long evaluation would run on, and

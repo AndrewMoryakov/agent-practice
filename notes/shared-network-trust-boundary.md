@@ -4,7 +4,7 @@ To put a private admin surface behind a reverse proxy, a service was published o
 the gateway address of the network the proxy lived on. It worked, and it looked
 local: the port answered only on that internal address, not the public one.
 
-The network had about seventeen other members, some of them internet-facing apps.
+The network had several other members, some of them internet-facing apps.
 Their traffic to the gateway was translated by the runtime into a single source
 address — the very address the service had been told to trust as "the proxy". So
 every neighbour reached the unauthenticated surface without the password, by doing

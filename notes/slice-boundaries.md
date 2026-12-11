@@ -17,7 +17,7 @@ And even once every call site is updated, the slice cannot be meaningfully green
 because the thing that gives the new shape meaning — the mapping — arrives in the
 next slice. Verification has no subject.
 
-The plan collapsed to two slices. The zero-skip rule the project holds survives
+The plan collapsed to two slices. The project's no-skipped-tests rule survives
 on two; it never could have survived on three.
 
 ## The check, before committing to a cut
